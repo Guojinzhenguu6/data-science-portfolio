@@ -37,3 +37,13 @@ python tools/build_interactive_chart.py
 ```
 
 `data/interactive_daily.csv` contains date, precipitation, crossings and temperature midpoint copied from the [project's calculated daily data](https://github.com/Guojinzhenguu6/data-science-project/blob/main/results/analysis_daily.csv). Data sources and permissions are documented in the project README. The builder writes only `visualizations/precipitation_crossings.html`; it does not rerun the research analysis. The generated HTML bundles Plotly locally, avoiding an external script CDN. The website provides an embedded chart, a standalone chart link and a data download. The scatter plot shows unadjusted observations, not a causal effect or an adjusted model estimate.
+
+
+## CISC7204 Semester Project
+
+- [Assignment 01 — individual preliminary proposal](https://github.com/Guojinzhenguu6/data-science-project)
+- [Assignment 02 — Pair08 revised proposal](https://github.com/Guojinzhenguu6/CISC7204-Assignment02-Pair08)
+
+The two assignments document successive stages of the Fremont Bridge analysis. The proposal stages and preliminary analysis are complete. Further validation remains open. The existing Practice 09 showcase includes the dashboard, diagnostics, and interactive chart.
+
+[Commit 131ba03](https://github.com/Guojinzhenguu6/data-science-portfolio/commit/131ba03a51e36e4520033863383b232dcec30410) records the interactive chart added in response to a classmate’s suggestion.

@@ -50,3 +50,17 @@ Evaluate performance on later time periods, inspect seasonal assumptions and com
 Data: [City of Seattle / SDOT](https://data.seattle.gov/d/65db-xm6k) and [NOAA / NCEI](https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USW00024233/detail). Full snapshot provenance and permission notes are in the project README. Figures are calculated from these observations.
 
 This is a student project and implies no government endorsement.
+
+
+## CISC7204 Semester Project
+
+The semester project follows two stages of the same Fremont Bridge weather-and-crossings analysis.
+
+- [Assignment 01 — individual preliminary proposal](https://github.com/Guojinzhenguu6/data-science-project) established the research question and reproducible workflow.
+- [Assignment 02 — Pair08 revised proposal](https://github.com/Guojinzhenguu6/CISC7204-Assignment02-Pair08) presents the joint research question, the revised explanation of the visual evidence, and the reproducible analysis and diagnostics.
+
+The proposal stages and preliminary analysis are complete. Further validation of the model on later periods remains open. The existing Fremont Bridge showcase above is my Practice 09 portfolio presentation.
+
+## Peer feedback
+
+A classmate suggested adding an interactive visualization. I added the Plotly scatter plot linked above so readers can inspect daily observations and filter by year. [View the feedback response commit](https://github.com/Guojinzhenguu6/data-science-portfolio/commit/131ba03a51e36e4520033863383b232dcec30410).
